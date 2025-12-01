@@ -1,13 +1,16 @@
-
-import React from "react";
-import './../styles/App.css';
+import React from 'react';
+import '../styles/App.css';
+import { AuthProvider } from '../contexts/AuthContext';
+import Auth from './Auth';
 
 const App = () => {
   return (
-    <div>
-        {/* Do not remove the main div */}
-    </div>
+    <AuthProvider>
+      <div>
+        <Auth />
+      </div>
+    </AuthProvider>
   )
 }
 
-export default App
+export default App;
